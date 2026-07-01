@@ -1,0 +1,6 @@
+@AiStudyAssistantApi_HostAddress = http://localhost:5262
+
+GET {{AiStudyAssistantApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
